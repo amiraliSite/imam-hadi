@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>امام هادی (علیه‌السلام) | از ولادت تا شهادت</title>
+<meta name="description" content="سایت تک‌صفحه‌ای سیرهٔ امام علی بن محمد الهادی (علیه‌السلام)، امام دهم شیعیان؛ از ولادت در صریا تا شهادت در سامرا، همراه با اسلایدر سیره، سخنان ماندگار و زیارت جامعه کبیره.">
+<meta name="theme-color" content="#04060d">
+<meta property="og:title" content="امام هادی (علیه‌السلام) | از ولادت تا شهادت">
+<meta property="og:description" content="سیری در زندگی امام دهم شیعیان؛ سیره، سخنان، القاب و گنجینهٔ معارف امام هادی (علیه‌السلام)">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23e8bd63' d='M50 2 L58 34 L90 22 L70 50 L98 58 L70 66 L90 94 L58 82 L50 98 L42 82 L10 94 L30 66 L2 58 L30 50 L10 22 L42 34 Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg0:#04060d;
+  --bg1:#0a0f21;
+  --bg2:#101836;
+  --gold:#e8bd63;
+  --gold-soft:#f6e3ab;
+  --gold-dim:#8f7434;
+  --teal:#38d6b7;
+  --txt:#eef1fb;
+  --mut:#a3abc9;
+  --line:rgba(232,189,99,.16);
+  --card:linear-gradient(180deg,rgba(20,28,58,.72),rgba(10,15,33,.86));
+  --radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Vazirmatn',Vazir,system-ui,'Segoe UI',Tahoma,sans-serif;
+  background:var(--bg0);color:var(--txt);
+  overflow-x:hidden;line-height:2;-webkit-font-smoothing:antialiased;
+}
+::selection{background:rgba(232,189,99,.35);color:#fff}
+section{position:relative;z-index:1;scroll-margin-top:84px;padding:clamp(3.6rem,9vw,6.2rem) 0}
+.container{max-width:1150px;margin-inline:auto;padding-inline:clamp(1.1rem,4vw,2rem)}
+.gold-text{background:linear-gradient(180deg,#fdf3d0 10%,#e8bd63 55%,#a97f2c 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ===== پس‌زمینهٔ کهکشانی ===== */
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.nebula{position:fixed;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none;z-index:0}
+.nebula.n1{width:52vmax;height:52vmax;top:-22vmax;right:-14vmax;background:radial-gradient(circle,rgba(56,214,183,.13),transparent 62%)}
+.nebula.n2{width:56vmax;height:56vmax;bottom:-26vmax;left:-16vmax;background:radial-gradient(circle,rgba(232,189,99,.10),transparent 62%)}
+
+/* ===== نوار پیشرفت ===== */
+.progress-bar{position:fixed;top:0;right:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,#8f7434,var(--gold),var(--gold-soft));box-shadow:0 0 12px rgba(232,189,99,.7);transition:width .1s linear}
+
+/* ===== ناوبری ===== */
+.nav{position:fixed;top:0;right:0;left:0;z-index:60;padding:.95rem 0;transition:padding .35s,background .35s,border .35s,-webkit-backdrop-filter .35s,backdrop-filter .35s}
+.nav.scrolled{background:rgba(5,8,18,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:.5rem 0}
+.nav-inner{max-width:1200px;margin-inline:auto;padding-inline:clamp(1rem,3vw,2rem);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.08rem;color:var(--gold-soft);text-decoration:none;white-space:nowrap}
+.brand .star{color:var(--gold);font-size:1.1rem;filter:drop-shadow(0 0 8px rgba(232,189,99,.8))}
+.nav-links{display:flex;gap:.25rem;list-style:none}
+.nav-links a{display:block;color:var(--mut);text-decoration:none;font-size:.93rem;font-weight:500;padding:.42rem .85rem;border-radius:99px;transition:color .25s,background .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold-soft);background:rgba(232,189,99,.09)}
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:10px;background:rgba(232,189,99,.07);border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.hamburger span{display:block;height:2px;width:100%;background:var(--gold-soft);border-radius:2px;transition:.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:920px){
+  .hamburger{display:flex}
+  .nav-links{position:fixed;top:64px;right:14px;left:14px;flex-direction:column;gap:.2rem;padding:.8rem;border-radius:20px;border:1px solid var(--line);background:rgba(6,9,20,.96);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);transform:translateY(-130%);opacity:0;transition:transform .35s,opacity .35s;pointer-events:none}
+  .nav-links.open{transform:none;opacity:1;pointer-events:auto}
+  .nav-links a{padding:.7rem 1rem;font-size:1rem}
+}
+
+/* ===== هیرو ===== */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:7.5rem 1.25rem 6.5rem;overflow:hidden}
+.bism{font-family:'Amiri',serif;font-size:clamp(1.05rem,2.6vw,1.45rem);color:var(--gold);letter-spacing:.06em;opacity:.95}
+.hero-title{font-size:clamp(2.35rem,7.4vw,4.9rem);font-weight:900;line-height:1.4;margin:.6rem 0 .35rem;filter:drop-shadow(0 0 30px rgba(232,189,99,.28))}
+.hero-sa{display:inline-block;margin:.4rem 0 1rem;padding:.18rem 1.25rem;font-size:clamp(.85rem,2vw,1rem);color:var(--gold-soft);border:1px solid rgba(232,189,99,.35);border-radius:99px;background:rgba(232,189,99,.06)}
+.hero-sub{color:var(--mut);max-width:660px;font-size:clamp(1rem,2.3vw,1.18rem);font-weight:300}
+.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 2rem;border-radius:99px;font-family:inherit;font-size:1rem;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn.primary{color:#231803;background:linear-gradient(135deg,#f6e3ab,var(--gold) 60%,#caa03c);box-shadow:0 10px 30px -8px rgba(232,189,99,.55)}
+.btn.primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px -8px rgba(232,189,99,.65)}
+.btn.ghost{color:var(--gold-soft);border:1px solid rgba(232,189,99,.4);background:rgba(232,189,99,.04)}
+.btn.ghost:hover{transform:translateY(-3px);background:rgba(232,189,99,.12)}
+.scroll-cue{position:absolute;bottom:5.6rem;right:50%;transform:translateX(50%);color:var(--gold);display:flex;flex-direction:column;align-items:center;gap:.1rem;font-size:.78rem;letter-spacing:.12em;opacity:.85;z-index:2}
+.scroll-cue .chev{animation:cue 1.8s ease-in-out infinite;font-size:1.15rem}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:.4}50%{transform:translateY(8px);opacity:1}}
+.dome-wrap{position:absolute;bottom:-4px;right:50%;transform:translateX(50%);width:min(760px,96vw);z-index:1;pointer-events:none;transition:transform .3s ease-out}
+.dome-glow{position:absolute;bottom:0;right:50%;transform:translate(50%,30%);width:min(560px,80vw);height:220px;background:radial-gradient(ellipse at 50% 100%,rgba(232,189,99,.22),transparent 65%);z-index:0;pointer-events:none}
+
+/* ===== سرصفحهٔ بخش‌ها ===== */
+.sec-head{text-align:center;margin-bottom:clamp(2rem,6vw,3.1rem)}
+.sec-eyebrow{color:var(--teal);font-size:.95rem;font-weight:500;letter-spacing:.06em}
+.sec-title{font-size:clamp(1.6rem,4.6vw,2.5rem);font-weight:800;color:#fff;margin:.35rem 0 .8rem;line-height:1.6}
+.sec-desc{color:var(--mut);max-width:760px;margin-inline:auto;font-size:clamp(.98rem,1.8vw,1.08rem);font-weight:300}
+.orn{display:flex;align-items:center;justify-content:center;gap:.85rem;color:var(--gold);margin:.25rem 0 .9rem;font-size:.9rem}
+.orn::before,.orn::after{content:"";height:1px;width:min(92px,20vw);border-radius:2px}
+.orn::before{background:linear-gradient(270deg,var(--gold-dim),transparent)}
+.orn::after{background:linear-gradient(90deg,var(--gold-dim),transparent)}
+
+/* ===== بخش معرفی ===== */
+.lead{color:var(--txt);font-weight:300;font-size:clamp(1.02rem,2vw,1.16rem);max-width:900px;margin:0 auto 2.6rem;text-align:center}
+.lead b{color:var(--gold-soft);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:clamp(.8rem,2vw,1.15rem)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);text-align:center;padding:1.55rem .9rem;transition:transform .3s,border-color .3s}
+.stat:hover{transform:translateY(-5px);border-color:rgba(232,189,99,.42)}
+.stat .num{font-size:clamp(1.75rem,4.6vw,2.6rem);font-weight:900;line-height:1.3}
+.stat .lbl{color:#fff;font-weight:700;font-size:.98rem;margin-top:.15rem}
+.stat .sub{color:var(--mut);font-size:.8rem;font-weight:300}
+
+/* ===== اسلایدر سیره (تایم‌لاین) ===== */
+#sireh .bg-accent{position:absolute;inset:0;background:radial-gradient(800px 380px at 85% 0%,rgba(56,214,183,.05),transparent 60%),radial-gradient(700px 400px at 10% 100%,rgba(232,189,99,.05),transparent 60%);pointer-events:none}
+.tl-wrap{position:relative}
+.tl-viewport{display:flex;gap:1.15rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.4rem .4rem 1.9rem;scrollbar-width:none;cursor:grab}
+.tl-viewport::-webkit-scrollbar{display:none}
+.tl-viewport.dragging{cursor:grabbing;scroll-snap-type:none}
+.tl-card{flex:0 0 min(350px,84vw);scroll-snap-align:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.75rem 1.5rem 1.6rem;position:relative;overflow:hidden;transition:border-color .3s,transform .3s,box-shadow .3s}
+.tl-card::before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.55;transition:opacity .3s}
+.tl-card:hover{border-color:rgba(232,189,99,.45);transform:translateY(-5px);box-shadow:0 24px 50px -24px rgba(0,0,0,.85)}
+.tl-card:hover::before{opacity:1}
+.tl-icon{width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;border-radius:14px;background:rgba(232,189,99,.1);border:1px solid rgba(232,189,99,.25);margin-bottom:1rem}
+.tl-year{display:inline-block;background:rgba(232,189,99,.1);color:var(--gold-soft);border:1px solid rgba(232,189,99,.3);padding:.16rem .95rem;border-radius:99px;font-weight:700;font-size:.92rem;margin-bottom:.75rem}
+.tl-card h3{color:#fff;font-size:1.22rem;margin-bottom:.55rem}
+.tl-card p{color:var(--mut);font-size:.95rem;font-weight:300}
+.tl-card p b{color:var(--gold-soft);font-weight:600}
+.tl-controls{display:flex;align-items:center;justify-content:center;gap:clamp(.8rem,3vw,1.6rem);margin-top:.4rem}
+.tl-btn{width:47px;height:47px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:1.15rem;color:var(--gold-soft);background:rgba(232,189,99,.07);border:1px solid rgba(232,189,99,.35);border-radius:50%;cursor:pointer;transition:.25s;-webkit-tap-highlight-color:transparent}
+.tl-btn:hover{background:rgba(232,189,99,.2);transform:scale(1.08)}
+.tl-dots{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;justify-content:center;max-width:min(430px,52vw)}
+.tl-dot{width:9px;height:9px;border-radius:50%;background:rgba(232,189,99,.25);border:none;cursor:pointer;padding:0;transition:.3s}
+.tl-dot.active{background:var(--gold);box-shadow:0 0 10px rgba(232,189,99,.8);transform:scale(1.25)}
+.tl-hint{text-align:center;color:#7d85a6;font-size:.82rem;margin-top:1.1rem;font-weight:300}
+
+/* ===== اسلایدر سخنان ===== */
+.qs{position:relative;max-width:880px;margin-inline:auto;outline:none}
+.qs:focus-visible .qs-viewport{border-color:rgba(232,189,99,.55)}
+.qs-viewport{overflow:hidden;border-radius:26px;border:1px solid var(--line);background:radial-gradient(1100px 380px at 50% -8%,rgba(232,189,99,.08),transparent 60%),linear-gradient(180deg,rgba(18,26,54,.78),rgba(8,12,26,.92))}
+.qs-track{display:flex;transition:transform .75s cubic-bezier(.22,.75,.25,1)}
+.qs-slide{flex:0 0 100%;padding:clamp(2.2rem,6vw,3.5rem) clamp(1.4rem,7vw,4.2rem);text-align:center;position:relative;user-select:none}
+.qs-slide::before{content:"❝";position:absolute;top:1.1rem;right:1.6rem;font-size:3.2rem;color:rgba(232,189,99,.16);line-height:1}
+.qs-ar{font-family:'Amiri',serif;font-size:clamp(1.45rem,4.6vw,2.15rem);line-height:2.05;color:#f3e5bb;text-shadow:0 2px 28px rgba(232,189,99,.22)}
+.qs-fa{color:var(--txt);font-size:clamp(1rem,2.4vw,1.2rem);font-weight:300;margin-top:1.05rem;max-width:640px;margin-inline:auto}
+.qs-fa b{color:var(--gold-soft);font-weight:600}
+.qs-src{display:inline-block;margin-top:1.35rem;color:var(--teal);font-size:.86rem;font-weight:500;border:1px solid rgba(56,214,183,.28);background:rgba(56,214,183,.06);padding:.24rem .95rem;border-radius:99px}
+.qs-controls{display:flex;align-items:center;justify-content:center;gap:clamp(.7rem,2.5vw,1.3rem);margin-top:1.6rem}
+.qs-btn{width:47px;height:47px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--gold-soft);background:rgba(232,189,99,.07);border:1px solid rgba(232,189,99,.35);border-radius:50%;cursor:pointer;transition:.25s}
+.qs-btn:hover{background:rgba(232,189,99,.2);transform:scale(1.08)}
+.qs-progress{width:min(200px,36vw);height:5px;border-radius:99px;background:rgba(232,189,99,.15);overflow:hidden}
+.qs-progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--gold-dim),var(--gold),var(--gold-soft));border-radius:99px}
+.qs-dots{display:flex;gap:.5rem;justify-content:center;margin-top:1.15rem}
+.qs-dot{width:9px;height:9px;border-radius:50%;background:rgba(232,189,99,.25);border:none;cursor:pointer;padding:0;transition:.3s}
+.qs-dot.active{background:var(--gold);box-shadow:0 0 10px rgba(232,189,99,.8);transform:scale(1.25)}
+.qs-count{position:absolute;top:1.2rem;left:1.5rem;color:#7d85a6;font-size:.85rem;letter-spacing:.05em;z-index:2}
+@media (max-width:640px){
+  .qs-count{top:.85rem;left:50%;right:auto;transform:translateX(50%)}
+  .qs-slide{padding:3.6rem 1.4rem 2.4rem}
+  .qs-slide::before{top:.8rem;right:1rem;font-size:2.6rem}
+}
+
+/* ===== القاب ===== */
+.titles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:clamp(.85rem,2vw,1.15rem)}
+.title-card{background:linear-gradient(165deg,rgba(232,189,99,.09),rgba(10,15,33,.65));border:1px solid var(--line);border-radius:var(--radius);padding:1.85rem 1.4rem;text-align:center;transition:transform .3s,border-color .3s}
+.title-card:hover{transform:translateY(-5px);border-color:rgba(232,189,99,.45)}
+.title-card .ar{font-family:'Amiri',serif;font-size:2.05rem;color:var(--gold-soft);line-height:1.4;text-shadow:0 0 26px rgba(232,189,99,.3)}
+.title-card .fa{font-weight:800;color:#fff;margin:.35rem 0 .5rem;font-size:1.12rem}
+.title-card p{color:var(--mut);font-size:.92rem;font-weight:300}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:1.8rem}
+.chip{color:var(--gold-soft);background:rgba(232,189,99,.07);border:1px solid var(--line);padding:.3rem 1rem;border-radius:99px;font-size:.88rem}
+
+/* ===== گنجینهٔ آثار ===== */
+.works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.05rem}
+.work-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.5rem;transition:transform .3s,border-color .3s}
+.work-card:hover{transform:translateY(-5px);border-color:rgba(232,189,99,.45)}
+.work-card .w-icon{font-size:1.6rem;margin-bottom:.7rem}
+.work-card h3{color:#fff;font-size:1.1rem;margin-bottom:.45rem}
+.work-card p{color:var(--mut);font-size:.92rem;font-weight:300}
+
+/* ===== یاران ===== */
+.comp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:.95rem}
+.comp{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.15rem;text-align:center;transition:transform .3s,border-color .3s}
+.comp:hover{transform:translateY(-5px);border-color:rgba(232,189,99,.45)}
+.comp .name{color:#fff;font-weight:700;font-size:1.02rem}
+.comp .role{color:var(--teal);font-size:.8rem;margin:.25rem 0 .55rem}
+.comp p{color:var(--mut);font-size:.85rem;font-weight:300}
+.comp-stats{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:1.8rem}
+.comp-stat{color:var(--gold-soft);background:rgba(232,189,99,.07);border:1px solid var(--line);padding:.35rem 1.1rem;border-radius:99px;font-size:.88rem}
+.comp-stat b{font-weight:800}
+
+/* ===== شهادت ===== */
+#shahadat{background:linear-gradient(180deg,transparent,rgba(2,3,8,.72) 16%,#020308 48%,rgba(2,3,8,.72) 84%,transparent)}
+.martyr-card{max-width:860px;margin-inline:auto;text-align:center;border:1px solid rgba(232,189,99,.15);border-radius:30px;background:radial-gradient(650px 300px at 50% 0%,rgba(232,189,99,.07),transparent),rgba(3,4,10,.8);padding:clamp(2.6rem,7vw,4.2rem) clamp(1.2rem,5vw,3rem);position:relative}
+.m-date{font-size:clamp(2.05rem,6.4vw,3.3rem);font-weight:900;color:#fff;line-height:1.5}
+.m-title{color:var(--mut);font-size:clamp(1rem,2.4vw,1.2rem);font-weight:300;margin-top:.3rem}
+.m-text{color:var(--txt);font-weight:300;font-size:clamp(.98rem,2vw,1.1rem);max-width:680px;margin:1.5rem auto 0}
+.m-text b{color:var(--gold-soft);font-weight:600}
+.candles{display:flex;justify-content:center;gap:2.4rem;margin:2.4rem 0 .6rem}
+.candle{display:flex;flex-direction:column;align-items:center}
+.flame-wrap{position:relative;width:26px;height:38px;margin-bottom:-4px;z-index:2}
+.flame{position:absolute;bottom:0;right:50%;transform:translateX(50%);width:14px;height:24px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 78%,#fff8dd 0%,#ffd873 32%,#ff9d2e 62%,rgba(255,90,0,0) 78%);filter:blur(.4px);animation:flicker 1.7s ease-in-out infinite;transform-origin:50% 100%}
+.flame-wrap::before{content:"";position:absolute;top:-6px;right:50%;transform:translateX(50%);width:52px;height:52px;border-radius:50%;background:radial-gradient(circle,rgba(255,178,64,.32),transparent 66%)}
+.candle .wax{width:30px;height:74px;border-radius:8px 8px 4px 4px;background:linear-gradient(180deg,#f7ead0,#d9bd85 20%,#b28d4e 85%,#8a6a33);box-shadow:inset -6px 0 10px rgba(0,0,0,.28)}
+.candle .wax::before{content:"";display:block;width:3px;height:9px;margin:0 auto;border-radius:2px;background:#3a2c10}
+@keyframes flicker{0%,100%{transform:translateX(50%) scaleY(1) rotate(-1.5deg)}25%{transform:translateX(48%) scaleY(1.08) rotate(1.5deg)}55%{transform:translateX(52%) scaleY(.94) rotate(-2deg)}80%{transform:translateX(50%) scaleY(1.05) rotate(2deg)}}
+.salawat-box{margin-top:2.4rem;display:flex;flex-direction:column;align-items:center;gap:.65rem}
+.salawat-btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 2.3rem;border-radius:99px;border:1px solid rgba(232,189,99,.5);color:#241a04;font-weight:800;font-size:1.02rem;font-family:inherit;cursor:pointer;background:linear-gradient(135deg,#f6e3ab,var(--gold) 62%,#c89a3c);box-shadow:0 12px 34px -10px rgba(232,189,99,.55);transition:transform .25s,box-shadow .25s}
+.salawat-btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 44px -10px rgba(232,189,99,.7)}
+.salawat-btn:active{transform:scale(.97)}
+.salawat-count{color:var(--mut);font-size:.9rem}
+.salawat-count b{color:var(--gold-soft);font-weight:800;font-size:1.05rem}
+.float-sal{position:fixed;z-index:70;color:var(--gold-soft);font-size:1.05rem;font-weight:500;pointer-events:none;animation:floatUp 1.6s ease-out forwards;text-shadow:0 0 18px rgba(232,189,99,.6);white-space:nowrap}
+@keyframes floatUp{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(-110px)}}
+
+/* ===== فوتر ===== */
+footer{position:relative;z-index:1;border-top:1px solid var(--line);background:rgba(4,6,14,.86);padding:3.2rem 0 2.4rem;text-align:center}
+.foot-salawat{font-family:'Amiri',serif;font-size:clamp(1.1rem,3vw,1.5rem);color:var(--gold-soft);text-shadow:0 0 24px rgba(232,189,99,.25)}
+.foot-src{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin:1.6rem 0 .9rem}
+.foot-src a{color:var(--mut);text-decoration:none;font-size:.85rem;border:1px solid var(--line);padding:.28rem .95rem;border-radius:99px;transition:.25s}
+.foot-src a:hover{color:var(--gold-soft);border-color:rgba(232,189,99,.45);background:rgba(232,189,99,.07)}
+.foot-credit{color:#7d85a6;font-size:.85rem;font-weight:300}
+.foot-credit a{color:var(--gold);text-decoration:none}
+.foot-credit a:hover{text-decoration:underline}
+.to-top{position:fixed;bottom:1.4rem;left:1.4rem;z-index:65;width:46px;height:46px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:var(--gold-soft);background:rgba(6,9,20,.85);border:1px solid rgba(232,189,99,.4);cursor:pointer;opacity:0;transform:translateY(14px);pointer-events:none;transition:.35s;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:rgba(232,189,99,.18)}
+
+/* ===== انیمیشن ظهور ===== */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .flame,.scroll-cue .chev{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="nebula n1" aria-hidden="true"></div>
+<div class="nebula n2" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#hero"><span class="star">✦</span>امام هادی (ع)</a>
+    <button class="hamburger" id="hamburger" aria-label="باز و بسته کردن منو" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="active">خانه</a></li>
+      <li><a href="#sireh">سیره</a></li>
+      <li><a href="#aqval">سخنان</a></li>
+      <li><a href="#alqab">القاب</a></li>
+      <li><a href="#ganjineh">آثار</a></li>
+      <li><a href="#yaran">یاران</a></li>
+      <li><a href="#shahadat">شهادت</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <p class="bism">﷽</p>
+  <h1 class="hero-title gold-text">امام علی بن محمد الهادی</h1>
+  <span class="hero-sa">علیه‌السلام ✦ امام دهم شیعیان</span>
+  <p class="hero-sub">هادیِ امّت و فقیهِ آلِ محمد؛ خورشیدی که در مدینه برآمد، در سامرا درخشید و در ۳ رجب ۲۵۴ هجری قمری غروب کرد. سیری در زندگی، سیره و سخنان او.</p>
+  <div class="hero-cta">
+    <a class="btn primary" href="#sireh">آغاز سیرِ سیره</a>
+    <a class="btn ghost" href="#aqval">سخنان امام</a>
+  </div>
+  <div class="dome-glow" aria-hidden="true"></div>
+  <div class="dome-wrap" id="domeWrap" aria-hidden="true">
+    <svg viewBox="0 0 800 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نقش گنبد و مناره">
+      <defs>
+        <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f6e3ab"/><stop offset=".45" stop-color="#c89a3e"/><stop offset="1" stop-color="#5c4517"/>
+        </linearGradient>
+        <linearGradient id="gGold2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#e8bd63" stop-opacity=".9"/><stop offset="1" stop-color="#3a2c10" stop-opacity=".5"/>
+        </linearGradient>
+      </defs>
+      <g opacity=".9">
+        <rect x="120" y="90" width="12" height="120" rx="3" fill="url(#gGold)"/>
+        <path d="M126 58 L134 92 H118 Z" fill="#e8bd63"/><circle cx="126" cy="55" r="3" fill="#f6e3ab"/>
+        <rect x="113" y="104" width="26" height="5" rx="2" fill="#c89a3e"/><rect x="113" y="152" width="26" height="5" rx="2" fill="#c89a3e"/>
+        <rect x="668" y="90" width="12" height="120" rx="3" fill="url(#gGold)"/>
+        <path d="M674 58 L682 92 H666 Z" fill="#e8bd63"/><circle cx="674" cy="55" r="3" fill="#f6e3ab"/>
+        <rect x="661" y="104" width="26" height="5" rx="2" fill="#c89a3e"/><rect x="661" y="152" width="26" height="5" rx="2" fill="#c89a3e"/>
+      </g>
+      <rect x="399" y="24" width="2.5" height="24" fill="#f6e3ab"/><circle cx="400" cy="21" r="3.4" fill="#f6e3ab"/>
+      <path d="M400 46 C336 92 326 148 326 198 H474 C474 148 464 92 400 46 Z" fill="url(#gGold)"/>
+      <rect x="320" y="194" width="160" height="11" rx="3" fill="#8a6a33"/>
+      <rect x="208" y="203" width="384" height="57" rx="6" fill="url(#gGold2)"/>
+      <g fill="#070a16" opacity=".9">
+        <path d="M238 254 v-26 a11 11 0 0 1 22 0 v26 z"/><path d="M286 254 v-26 a11 11 0 0 1 22 0 v26 z"/>
+        <path d="M334 254 v-26 a11 11 0 0 1 22 0 v26 z"/><path d="M444 254 v-26 a11 11 0 0 1 22 0 v26 z"/>
+        <path d="M492 254 v-26 a11 11 0 0 1 22 0 v26 z"/><path d="M540 254 v-26 a11 11 0 0 1 22 0 v26 z"/>
+        <path d="M382 254 v-28 a18 18 0 0 1 36 0 v28 z" opacity="1"/>
+      </g>
+    </svg>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span>اسکرول</span><span class="chev">⌄</span></div>
+</section>
+
+<section id="intro">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">شناخت امام</p>
+      <div class="orn">✦ ✦ ✦</div>
+      <h2 class="sec-title">دهمین اخترِ <span class="gold-text">ولایت</span></h2>
+      <p class="sec-desc">حضرت علی بن محمد الهادی (ع)؛ ملقّب به «نَقی» و «هادی»، فرزند امام جواد (ع) و پدر امام حسن عسکری (ع)</p>
+    </div>
+    <p class="lead reveal">امام هادی (ع) در روستای <b>صریا</b> نزدیک مدینه چشم به جهان گشود و در هشت‌سالگی، پس از شهادت پدر بزرگوارش به امامت رسید. حدود بیست سالِ آخر عمر شریفش را در <b>سامرا</b> و زیر نظر مستقیم خلفای عباسی گذراند؛ اما در همین سال‌ها با پیوندِ یک <b>شبکهٔ وکلا</b> از مدینه تا مصر و با پرورش شاگردان فرهیخته، مدرسهٔ فکری تشیع را اداره کرد و چراغِ امامت را روشن نگاه داشت.</p>
+    <div class="stats">
+      <div class="stat reveal d1"><div class="num gold-text"><span data-count="212">۰</span></div><div class="lbl">سال ولادت (ه.ق)</div><div class="sub">صریا، نزدیک مدینه — ۱۵ ذی‌الحجه</div></div>
+      <div class="stat reveal d2"><div class="num gold-text"><span data-count="8">۰</span></div><div class="lbl">سالگی در آغاز امامت</div><div class="sub">پس از شهادت امام جواد (ع) — ۲۲۰ ه.ق</div></div>
+      <div class="stat reveal d3"><div class="num gold-text"><span data-count="34">۰</span></div><div class="lbl">سال دوران امامت</div><div class="sub">از ۲۲۰ تا ۲۵۴ هجری قمری</div></div>
+      <div class="stat reveal d4"><div class="num gold-text"><span data-count="20">۰</span></div><div class="lbl">سال اقامت در سامرا</div><div class="sub">«سرّ من رأی»، پایتخت خلافت عباسی</div></div>
+      <div class="stat reveal d4"><div class="num gold-text"><span data-count="42">۰</span></div><div class="lbl">سال عمر با برکت</div><div class="sub">شهادت در ۳ رجب ۲۵۴ ه.ق</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="sireh">
+  <div class="bg-accent" aria-hidden="true"></div>
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">سیره‌نامه</p>
+      <div class="orn">✦ ✦ ✦</div>
+      <h2 class="sec-title">از ولادت تا <span class="gold-text">شهادت</span></h2>
+      <p class="sec-desc">هشت پرده از زندگی امام هادی (ع)؛ کارت‌ها را ورق بزنید</p>
+    </div>
+    <div class="tl-wrap reveal">
+      <div class="tl-viewport" id="tlViewport">
+
+        <article class="tl-card">
+          <div class="tl-icon">🌙</div>
+          <span class="tl-year">۱۵ ذی‌الحجه ۲۱۲ ه.ق</span>
+          <h3>ولادت در صریا</h3>
+          <p>در روستای صریا در حوالی مدینه، در خانوادهٔ امامت چشم به جهان گشود. پدرش <b>امام محمد تقی جوادالائمه (ع)</b> و مادرش بانوی پاکدامن <b>سمانهٔ مغربیه</b> بود. کنیه‌اش «ابوالحسن» بود و بعدها «ابوالحسن ثالث» خوانده شد تا با امام کاظم و امام رضا (ع) اشتباه نشود.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">✨</div>
+          <span class="tl-year">۲۲۰ ه.ق</span>
+          <h3>امامت در هشت‌سالگی</h3>
+          <p>پس از شهادت پدر، در هشت‌سالگی به امامت رسید و شیعیان جز عدهٔ اندکی امامتش را پذیرفتند. <b>جنیدی</b>، عالمی که برای «تعلیم و مراقبت» از کودکِ امام گمارده شده بود، چنان از دانش و فضیلت او در ماند که خود شاگرد و از پیروانش شد.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">🕌</div>
+          <span class="tl-year">۲۳۳ ه.ق</span>
+          <h3>احضار اجباری به سامرا</h3>
+          <p>با بدگویی کارگزاران حکومت و گزارش‌هایی دربارهٔ گرایش مردم به او، <b>متوکل عباسی</b> امام را از مدینه به سامرا احضار کرد. به روایت یعقوبی، نخستین شب را به دستور خلیفه در «خانِ صعالیک» نگه داشتند تا او را تحقیر کنند؛ این سفر، آغاز حدود بیست سال اقامت در «سرّ من رأی» بود.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">📜</div>
+          <span class="tl-year">دوران سامرا</span>
+          <h3>مدرسهٔ سامرا و شبکهٔ وکلا</h3>
+          <p>امام در سامرا نیز دست از هدایت برنداشت: شبکهٔ گستردهٔ <b>وکلا</b> از مدینه تا مصر، پاسخ به پرسش‌های فقهی و اعتقادی، و پرورش شاگردانی چون <b>عبدالعظیم حسنی</b> و <b>ناصر کبیر</b>. به شمارش جعفریان، نزدیک به ۱۹۰ تن از راویان شناخته‌شده از او حدیث نقل کرده‌اند.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">🦁</div>
+          <span class="tl-year">کرامت</span>
+          <h3>در قفس شیر</h3>
+          <p>در روایات مشهور آمده است متوکل برای قتل امام، او را در میان شیرانِ درنده فرستاد. حضرت با یاد خدا آرامید و شیرِ گرسنه نزد او رام شد و بر زمین نشست؛ شاهدان مجلس در دیدن این کرامت، از بزرگی امام به حیرت افتادند.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">✉️</div>
+          <span class="tl-year">نامهٔ اهواز</span>
+          <h3>جبر، اختیار و حدِ وسط</h3>
+          <p>در نامه‌ای به مردم اهواز، امام با استناد به آیات قرآن، کلام بنیادین اهل بیت (ع) را تبیین کرد: <b>«لا جَبرَ وَ لا تَفویضَ؛ بَل أمرٌ بَینَ الأمرَین»</b> — نه جبر و نه تفویض، بلکه راهی میان آن دو. این نامه از مهم‌ترین متون کلامی تشیع به شمار می‌آید.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">🎭</div>
+          <span class="tl-year">مجلس متوکل</span>
+          <h3>شعری که بزمِ شراب را برچید</h3>
+          <p>متوکل در بزمی پر از شراب، جامی به امام تعارف کرد؛ حضرت فرمود: <b>«گوشت و خون من هرگز با شراب آمیخته نشده است.»</b> آن‌گاه به خواست خلیفه شعری خواند؛ اشعار چنان کوبنده بود که به نقل <b>مسعودی</b>، صورت متوکل از گریه خیس شد و دستور داد بساط شراب را برچیدند.</p>
+        </article>
+
+        <article class="tl-card">
+          <div class="tl-icon">🕯️</div>
+          <span class="tl-year">۳ رجب ۲۵۴ ه.ق</span>
+          <h3>شهادت؛ غروب خورشید سامرا</h3>
+          <p>سرانجام در سوم رجب ۲۵۴ هجری قمری، به تحریک <b>معتز</b>، خلیفهٔ عباسی، مسموم شد و در چهل‌ودو سالگی به شهادت رسید. پیکرش در خانه‌اش در سامرا به خاک سپرده شد و امروز آن مکان، <b>حرم عسکریین</b>، قبلهٔ دل‌های شیعیان است.</p>
+        </article>
+
+      </div>
+      <div class="tl-controls">
+        <button class="tl-btn" id="tlPrev" aria-label="کارت قبلی">›</button>
+        <div class="tl-dots" id="tlDots"></div>
+        <button class="tl-btn" id="tlNext" aria-label="کارت بعدی">‹</button>
+      </div>
+      <p class="tl-hint">کارت‌ها را بکشید یا با دکمه‌ها ورق بزنید ✦</p>
+    </div>
+  </div>
+</section>
+<section id="aqval">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">سخنان ماندگار</p>
+      <div class="orn">✦ ✦ ✦</div>
+      <h2 class="sec-title">در پرتو <span class="gold-text">کلمات نورانی</span></h2>
+      <p class="sec-desc">گویی برگزیده از امام هادی (ع)؛ همراه با ترجمهٔ فارسی و منبع</p>
+    </div>
+    <div class="qs reveal" id="qs" tabindex="0" aria-roledescription="اسلایدر سخنان" aria-label="اسلایدر سخنان امام هادی (ع)؛ با کلیدهای جهت‌دار هم می‌توانید جابه‌جا شوید">
+      <span class="qs-count" id="qsCount">۱ از ۶</span>
+      <div class="qs-viewport">
+        <div class="qs-track" id="qsTrack">
+
+          <div class="qs-slide">
+            <p class="qs-ar" dir="rtl">«الدُّنیا سوقٌ؛ رَبِحَ فیها قَومٌ وَخَسِرَ آخَرونَ»</p>
+            <p class="qs-fa">«دنیا بازاری است؛ گروهی در آن <b>سود</b> می‌برند و گروهی <b>زیان</b> می‌کنند.»</p>
+            <span class="qs-src">تحف العقول، ص ۴۸۳</span>
+          </div>
+
+          <div class="qs-slide">
+            <p class="qs-ar" dir="rtl">«مَن هانَت عَلَیهِ نَفسُهُ فَلا تَأمَن شَرَّهُ»</p>
+            <p class="qs-fa">«هر که خود را <b>خوار</b> بشمارد، از شرّ او در امان مباش.»</p>
+            <span class="qs-src">تحف العقول، ص ۴۸۳</span>
+          </div>
+
+          <div class="qs-slide">
+            <p class="qs-ar" dir="rtl">«مَن کَرُمَت عَلَیهِ نَفسُهُ هانَت عَلَیهِ الدُّنیا»</p>
+            <p class="qs-fa">«هر که جانش بر او <b>گرامی</b> است، دنیا بر او خوار است.»</p>
+            <span class="qs-src">تحف العقول</span>
+          </div>
+
+          <div class="qs-slide">
+            <p class="qs-ar" dir="rtl">«مَن أطاعَ الخالِقَ لَم یُبالِ بِسَخطِ المَخلوقین»</p>
+            <p class="qs-fa">«هر که از <b>آفریدگار</b> پیروی کند، از خشمِ آفریدگان باکی ندارد؛ و هر که خدا را به خشم آورد، باید باور کند که آفریدگان بر او خشم خواهند گرفت.»</p>
+            <span class="qs-src">تحف العقول — چهل حدیث امام هادی (ع)</span>
+          </div>
+
+          <div class="qs-slide">
+            <p class="qs-ar" dir="rtl">«الرِّضا بِمَکرُوهِ القَضاءِ أرفَعُ دَرَجاتِ الیَقینِ»</p>
+            <p class="qs-fa">«خشنودی به قضای <b>ناخوشایند</b>، برترینِ درجه‌های یقین است.»</p>
+            <span class="qs-src">تحف العقول</span>
+          </div>
+
+          <div class="qs-slide">
+            <p class="qs-ar" dir="rtl">«اَلسَّلامُ عَلَیکُم یا أهلَ بَیتِ النُّبُوَّةِ وَمَعدِنَ الرِّسالَةِ وَمُختَلَفَ المَلائِکَةِ»</p>
+            <p class="qs-fa">«سلام بر شما، ای <b>خاندان نبوت</b>، سرچشمهٔ رسالت و جایگاه فرشتگان.»</p>
+            <span class="qs-src">آغاز زیارت جامعهٔ کبیره — میراث ماندگار امام هادی (ع)</span>
+          </div>
+
+        </div>
+      </div>
+      <div class="qs-controls">
+        <button class="qs-btn" id="qsPrev" aria-label="سخن قبلی">›</button>
+        <div class="qs-progress" aria-hidden="true"><div class="qs-progress-bar" id="qsProgressBar"></div></div>
+        <button class="qs-btn" id="qsNext" aria-label="سخن بعدی">‹</button>
+      </div>
+      <div class="qs-dots" id="qsDots"></div>
+    </div>
+  </div>
+</section>
+
+<section id="alqab">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">لقب و کنیه</p>
+      <div class="orn">✦ ✦ ✦</div>
+      <h2 class="sec-title">القاب <span class="gold-text">نورانی</span></h2>
+      <p class="sec-desc">نامی که هر یک، پرتوی از مقام و سیرهٔ آن حضرت است</p>
+    </div>
+    <div class="titles-grid">
+      <div class="title-card reveal d1"><div class="ar">الهادی</div><div class="fa">هادی</div><p>چرا در روزگارِ خود، بهترینِ هدایت‌گرانِ مردم به سوی خیر بود.</p></div>
+      <div class="title-card reveal d2"><div class="ar">النَّقی</div><div class="fa">نَقی</div><p>پاک و گزیده؛ آیینه‌ای از طهارت اهل بیت (علیهم‌السلام).</p></div>
+      <div class="title-card reveal d3"><div class="ar">الفَقیه</div><div class="fa">فقیه</div><p>دانشمندِ آگاه به احکام الهی؛ از این‌رو «عالم» و «امین» نیز لقب او شد.</p></div>
+      <div class="title-card reveal d4"><div class="ar">امینُالله</div><div class="fa">امین‌الله</div><p>امانت‌دارِ وحی و علمِ پیامبر (ص) در میان امت.</p></div>
+    </div>
+    <div class="chips reveal">
+      <span class="chip">ابوالحسن ثالث (کنیه)</span><span class="chip">عسکری</span><span class="chip">ابن‌الرضا</span>
+      <span class="chip">مرتضی</span><span class="chip">عالم</span><span class="chip">ناصح</span><span class="chip">خالص</span><span class="chip">طیب</span>
+    </div>
+  </div>
+</section>
+
+<section id="ganjineh">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">گنجینهٔ معارف</p>
+      <div class="orn">✦ ✦ ✦</div>
+      <h2 class="sec-title">میراث <span class="gold-text">علمی</span></h2>
+      <p class="sec-desc">آنچه از امام دهم (ع) بر جای مانده است</p>
+    </div>
+    <div class="works-grid">
+      <div class="work-card reveal d1"><div class="w-icon">📖</div><h3>زیارت جامعهٔ کبیره</h3><p>سرمشقِ امام‌شناسی؛ از رساترین متون اهل بیت (ع) در معرفی جایگاه ائمه که به امام هادی (ع) نسبت داده شده است.</p></div>
+      <div class="work-card reveal d2"><div class="w-icon">🕌</div><h3>زیارت غدیریه</h3><p>زیارتی که محور آن تولّی و تبرّی و بیان فضایل امیرالمؤمنین علی (ع) است.</p></div>
+      <div class="work-card reveal d3"><div class="w-icon">📜</div><h3>رسالهٔ اهواز</h3><p>نامه‌ای کلامی به مردم اهواز؛ تبیین «لا جَبرَ وَ لا تَفویضَ؛ بَل أمرٌ بَینَ الأمرَین» بر پایهٔ آیات قرآن.</p></div>
+      <div class="work-card reveal d4"><div class="w-icon">📚</div><h3>مسندالامام‌الهادی</h3><p>گردآوریِ عطاردی از روایات؛ نزدیک به ۳۵۰ حدیث از امام دهم (ع).</p></div>
+      <div class="work-card reveal d4"><div class="w-icon">✒️</div><h3>دیوان اشعار</h3><p>سروده‌هایی از امام (ع)، از جمله شعر ماندگارِ مجلس متوکل که خلیفه را به گریه انداخت.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="yaran">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">شاگردان و یاران</p>
+      <div class="orn">✦ ✦ ✦</div>
+      <h2 class="sec-title">مدرسهٔ <span class="gold-text">امامت</span></h2>
+      <p class="sec-desc">به پرورش یاران فرهیخته، چراغ ولایت را به عصر غیبت رساند</p>
+    </div>
+    <div class="comp-grid">
+      <div class="comp reveal d1"><div class="name">عبدالعظیم حسنی</div><div class="role">محدث و از یاران خاص</div><p>راویِ حدیثِ بلندِ اصولِ دین از امام؛ آرامگاهش در شهر ری، زیارتگاه شیعیان است.</p></div>
+      <div class="comp reveal d1"><div class="name">عثمان بن سعید عمری</div><div class="role">وکیلِ مورد اعتماد</div><p>از وکیلان برجستهٔ امام در بغداد؛ بعدها از نوّاب اربعه در عصر غیبت.</p></div>
+      <div class="comp reveal d2"><div class="name">ایوب بن نوح</div><div class="role">وکیل و راوی</div><p>از وکیلان امام در بغداد و بصره و از راویان حدیث.</p></div>
+      <div class="comp reveal d2"><div class="name">حسن بن راشد</div><div class="role">وکیل</div><p>از وکیلانِ مورد اعتماد امام در منطقهٔ بصره.</p></div>
+      <div class="comp reveal d3"><div class="name">حسن بن علی (ناصر کبیر)</div><div class="role">علویِ بزرگ</div><p>از راویانِ حدیث امام و پیشوای نهضت علویانِ طبرستان.</p></div>
+      <div class="comp reveal d3"><div class="name">موسی بن عمران نخعی</div><div class="role">راوی</div><p>از راویان و اصحاب امام هادی (علیه‌السلام).</p></div>
+    </div>
+    <div class="comp-stats reveal">
+      <span class="comp-stat">۱۸۵ راوی حدیث — <b>رجال شیخ طوسی</b></span>
+      <span class="comp-stat">حدود ۱۹۰ راوی شناخته‌شده — <b>به شمارش جعفریان</b></span>
+      <span class="comp-stat">۳۴۶ تن اصحاب — <b>به شمارش سید محمدکاظم قزوینی</b></span>
+    </div>
+  </div>
+</section>
+
+<section id="shahadat">
+  <div class="container">
+    <div class="martyr-card reveal">
+      <div class="candles" aria-hidden="true">
+        <div class="candle"><div class="flame-wrap"><div class="flame"></div></div><div class="wax"></div></div>
+        <div class="candle"><div class="flame-wrap"><div class="flame"></div></div><div class="wax"></div></div>
+      </div>
+      <div class="orn">✦ ✦ ✦</div>
+      <div class="m-date gold-text">۳ رجب ۲۵۴ ه.ق</div>
+      <p class="m-title">سالِ غروبِ خورشیدِ سامرا</p>
+      <p class="m-text">در سوم رجب سال ۲۵۴ هجری قمری، به تحریک <b>معتز</b>، خلیفهٔ عباسی، امام هادی (ع) مسموم شد و در چهل‌ودو سالگی، پس از ۳۴ سال امامت، به شهادت رسید. به روایت شیخ مفید، حضرت پس از حدود ۲۰ سال و ۹ ماه اقامت در سامرا رحلت کرد و فرزندش امام حسن عسکری (ع) بر پیکر پدر نماز گزارد.</p>
+      <p class="m-text">امروز پیکر پاک او در <b>حرم عسکریین</b> در سامرا میزبان زائران است و شیعیان هر ساله، سالروز شهادتش را با سوگواری پاس می‌دارند.</p>
+      <div class="salawat-box">
+        <button class="salawat-btn" id="salawatBtn">🤲 صلوات بفرست</button>
+        <p class="salawat-count">صلوات‌های ثبت‌شدهٔ شما: <b id="salawatCount">۰</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <p class="foot-salawat">اَللّهُمَّ صَلِّ عَلی مُحَمَّدٍ وَ آلِ مُحَمَّد</p>
+    <div class="foot-src">
+      <a href="https://fa.wikishia.net/view/امام_هادی_علیه‌السلام" target="_blank" rel="noopener">ویکی‌شیعه</a>
+      <a href="https://hawzah.net" target="_blank" rel="noopener">حوزه‌نت</a>
+      <a href="https://ahlolbait.com/content/29107" target="_blank" rel="noopener">چهل حدیث امام هادی (ع) — معارف اهل‌البیت</a>
+      <a href="https://lib.eshia.ir" target="_blank" rel="noopener">تحف العقول — کتابخانهٔ اهل‌البیت</a>
+    </div>
+    <p class="foot-credit">ساخته‌شده با <span style="color:var(--gold)">✦</span> برای یادبود امام علی بن محمد الهادی (علیه‌السلام) — انتشار: <a href="https://github.com/amiralisite" target="_blank" rel="noopener">amiralisite</a></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="بازگشت به بالای صفحه">↑</button>
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s);};
+var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s));};
+var REDUCED=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function faNum(n){return Number(n).toLocaleString('fa-IR');}
+
+/* ===== آسمان پرستاره ===== */
+(function(){
+  var c=$('#stars'); if(!c)return;
+  var x=c.getContext('2d'),W=0,H=0,list=[],shoot=null;
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  function resize(){
+    W=window.innerWidth;H=window.innerHeight;
+    c.width=Math.round(W*dpr);c.height=Math.round(H*dpr);
+    c.style.width=W+'px';c.style.height=H+'px';
+    x.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.min(230,Math.round(W*H/8500));
+    list=[];
+    for(var i=0;i<n;i++)list.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.25+.35,p:Math.random()*6.28,s:.4+Math.random()*1.6,g:Math.random()<.2});
+  }
+  function frame(t){
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<list.length;i++){
+      var st=list[i],a=.3+.7*Math.abs(Math.sin(st.p+t/1500*st.s));
+      x.globalAlpha=a;x.fillStyle=st.g?'#f2d998':'#dfe6ff';
+      x.beginPath();x.arc(st.x,st.y,st.r,0,6.283);x.fill();
+    }
+    if(shoot){
+      shoot.x+=shoot.vx;shoot.y+=shoot.vy;shoot.life--;
+      var g=x.createLinearGradient(shoot.x,shoot.y,shoot.x-shoot.vx*9,shoot.y-shoot.vy*9);
+      g.addColorStop(0,'rgba(246,227,171,.9)');g.addColorStop(1,'rgba(246,227,171,0)');
+      x.globalAlpha=1;x.strokeStyle=g;x.lineWidth=1.6;x.lineCap='round';
+      x.beginPath();x.moveTo(shoot.x,shoot.y);x.lineTo(shoot.x-shoot.vx*9,shoot.y-shoot.vy*9);x.stroke();
+      if(shoot.life<=0||shoot.x<-90||shoot.y>H+90)shoot=null;
+    }else if(Math.random()<.0055){
+      var ang=Math.PI*(.66+Math.random()*.24);
+      shoot={x:Math.random()*W*.8+W*.1,y:Math.random()*H*.3,vx:-Math.cos(ang)*7,vy:Math.sin(ang)*7,life:70};
+    }
+    x.globalAlpha=1;
+    if(!REDUCED)requestAnimationFrame(frame);
+  }
+  resize();
+  window.addEventListener('resize',resize);
+  frame(0);
+})();
+
+/* ===== ناوبری، نوار پیشرفت و دکمهٔ بالا ===== */
+var nav=$('#nav'),burger=$('#hamburger'),navLinks=$('#navLinks'),toTop=$('#toTop');
+function onScroll(){
+  nav.classList.toggle('scrolled',window.scrollY>30);
+  var h=document.documentElement;
+  var p=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100;
+  $('#progressBar').style.width=p+'%';
+  toTop.classList.toggle('show',window.scrollY>600);
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+burger.addEventListener('click',function(){
+  var open=navLinks.classList.toggle('open');
+  burger.classList.toggle('open',open);
+  burger.setAttribute('aria-expanded',open?'true':'false');
+});
+navLinks.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){
+    navLinks.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+});
+toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:REDUCED?'auto':'smooth'});});
+
+/* ===== لینکِ فعالِ ناوبری ===== */
+(function(){
+  var linkMap={};
+  $$('.nav-links a').forEach(function(a){linkMap[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(!en.isIntersecting)return;
+      $$('.nav-links a').forEach(function(a){a.classList.remove('active');});
+      var l=linkMap[en.target.id];if(l)l.classList.add('active');
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  ['hero','intro','sireh','aqval','alqab','ganjineh','yaran','shahadat'].forEach(function(id){
+    var el=document.getElementById(id);if(el)io.observe(el);
+  });
+})();
+
+/* ===== انیمیشن ظهور ===== */
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}
+    });
+  },{threshold:.12});
+  $$('.reveal').forEach(function(el){io.observe(el);});
+})();
+
+/* ===== شمارندهٔ آمار ===== */
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(!en.isIntersecting)return;
+      io.unobserve(en.target);
+      var el=en.target,end=parseInt(el.getAttribute('data-count'),10);
+      if(REDUCED){el.textContent=faNum(end);return;}
+      var t0=performance.now(),dur=1400;
+      (function step(t){
+        var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);
+        el.textContent=faNum(Math.round(end*e));
+        if(k<1)requestAnimationFrame(step);
+      })(t0);
+    });
+  },{threshold:.6});
+  $$('[data-count]').forEach(function(el){io.observe(el);});
+})();
+
+/* ===== اسلایدر سیره (تایم‌لاین) ===== */
+(function(){
+  var vp=$('#tlViewport');if(!vp)return;
+  var cards=$$('.tl-card'),dotsBox=$('#tlDots'),idx=0;
+  vp.tabIndex=0;
+  cards.forEach(function(c,i){
+    var d=document.createElement('button');
+    d.className='tl-dot'+(i===0?' active':'');
+    d.setAttribute('aria-label','کارت '+faNum(i+1));
+    d.addEventListener('click',function(){go(i);});
+    dotsBox.appendChild(d);
+  });
+  var dots=$$('.tl-dot');
+  function setDots(){dots.forEach(function(d,i){d.classList.toggle('active',i===idx);});}
+  function go(i){
+    idx=Math.max(0,Math.min(cards.length-1,i));
+    cards[idx].scrollIntoView({behavior:REDUCED?'auto':'smooth',inline:'center',block:'nearest'});
+    setDots();
+  }
+  $('#tlNext').addEventListener('click',function(){go(idx+1);});
+  $('#tlPrev').addEventListener('click',function(){go(idx-1);});
+  function updateIdx(){
+    var vpc=vp.getBoundingClientRect().left+vp.clientWidth/2,best=0,bd=1e9;
+    cards.forEach(function(c,i){
+      var r=c.getBoundingClientRect(),m=Math.abs(r.left+r.width/2-vpc);
+      if(m<bd){bd=m;best=i;}
+    });
+    if(best!==idx){idx=best;setDots();}
+  }
+  var tick=false;
+  vp.addEventListener('scroll',function(){
+    if(!tick){tick=true;requestAnimationFrame(function(){updateIdx();tick=false;});}
+  },{passive:true});
+  /* کشیدن با ماوس */
+  var dragging=false,startX=0,startL=0,moved=0;
+  vp.addEventListener('pointerdown',function(e){
+    if(e.pointerType!=='mouse')return;
+    dragging=true;moved=0;startX=e.clientX;startL=vp.scrollLeft;
+    vp.classList.add('dragging');
+    try{vp.setPointerCapture(e.pointerId);}catch(err){}
+  });
+  vp.addEventListener('pointermove',function(e){
+    if(!dragging)return;
+    var dx=e.clientX-startX;moved=Math.abs(dx);
+    vp.scrollLeft=startL+dx;
+  });
+  ['pointerup','pointercancel'].forEach(function(ev){
+    vp.addEventListener(ev,function(){
+      if(!dragging)return;
+      dragging=false;vp.classList.remove('dragging');
+      updateIdx();
+      if(moved>8)go(idx);
+    });
+  });
+  /* کیبورد (در چیدمان راست‌به‌چپ) */
+  vp.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();go(idx+1);}
+    if(e.key==='ArrowRight'){e.preventDefault();go(idx-1);}
+  });
+})();
+
+/* ===== اسلایدر سخنان ===== */
+(function(){
+  var track=$('#qsTrack');if(!track)return;
+  var qsEl=$('#qs'),slides=$$('.qs-slide'),qDotsBox=$('#qsDots'),qCount=$('#qsCount'),qBar=$('#qsProgressBar');
+  var qi=0,timer=null,paused=false,vis=true,DUR=7000;
+  slides.forEach(function(s,i){
+    var d=document.createElement('button');
+    d.className='qs-dot'+(i===0?' active':'');
+    d.setAttribute('aria-label','سخن '+faNum(i+1));
+    d.addEventListener('click',function(){change(i);});
+    qDotsBox.appendChild(d);
+  });
+  var qDots=$$('.qs-dot');
+  function qGo(i){
+    qi=((i%slides.length)+slides.length)%slides.length;
+    track.style.transform='translateX('+(qi*100)+'%)';
+    qDots.forEach(function(d,j){d.classList.toggle('active',j===qi);});
+    qCount.textContent=faNum(qi+1)+' از '+faNum(slides.length);
+  }
+  function barRun(){
+    if(REDUCED){qBar.style.width='100%';return;}
+    qBar.style.transition='none';qBar.style.width='0';
+    void qBar.offsetWidth;
+    qBar.style.transition='width '+DUR+'ms linear';qBar.style.width='100%';
+  }
+  function schedule(){
+    clearInterval(timer);
+    barRun();
+    timer=setInterval(function(){
+      if(vis&&!paused){qGo(qi+1);barRun();}
+    },DUR);
+  }
+  function change(i){qGo(i);schedule();}
+  $('#qsNext').addEventListener('click',function(){change(qi+1);});
+  $('#qsPrev').addEventListener('click',function(){change(qi-1);});
+  qsEl.addEventListener('pointerenter',function(){paused=true;clearInterval(timer);qBar.style.transition='none';qBar.style.width='0';});
+  qsEl.addEventListener('pointerleave',function(){paused=false;schedule();});
+  qsEl.addEventListener('focusin',function(){paused=true;clearInterval(timer);});
+  qsEl.addEventListener('focusout',function(){paused=false;schedule();});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){vis=en.isIntersecting;});
+  },{threshold:.25});
+  io.observe(qsEl);
+  qsEl.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();change(qi+1);}
+    if(e.key==='ArrowRight'){e.preventDefault();change(qi-1);}
+  });
+  qGo(0);schedule();
+})();
+
+/* ===== صلوات ===== */
+(function(){
+  var btn=$('#salawatBtn'),cnt=$('#salawatCount');if(!btn)return;
+  var n=parseInt(localStorage.getItem('salawat-n')||'0',10)||0;
+  if(n)cnt.textContent=faNum(n);
+  btn.addEventListener('click',function(){
+    n++;localStorage.setItem('salawat-n',n);cnt.textContent=faNum(n);
+    var f=document.createElement('div');
+    f.className='float-sal';f.textContent='اللهم صل علی محمد و آل محمد';
+    var r=btn.getBoundingClientRect();
+    f.style.top=(r.top-10)+'px';
+    f.style.left=(r.left+r.width/2-110)+'px';
+    document.body.appendChild(f);
+    setTimeout(function(){f.remove();},1700);
+  });
+})();
+
+/* ===== پارالاکس ملایم گنبد ===== */
+(function(){
+  var dome=$('#domeWrap'),hero=$('#hero');
+  if(!dome||!hero||REDUCED||!window.matchMedia('(pointer:fine)').matches)return;
+  var svg=dome.querySelector('svg');
+  hero.addEventListener('mousemove',function(e){
+    var r=hero.getBoundingClientRect();
+    var dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;
+    svg.style.transform='translate('+(-dx*16)+'px,'+(-dy*10)+'px)';
+  });
+  hero.addEventListener('mouseleave',function(){svg.style.transform='';});
+})();
+})();
+</script>
+</body>
+</html>
+
+
+
