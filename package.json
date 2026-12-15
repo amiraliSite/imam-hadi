@@ -1,8 +1,8 @@
 {
   "name": "imam-hadi-site",
   "private": true,
-  "version": "2.0.0",
-  "description": "سایت تک‌صفحه‌ای سیرهٔ امام هادی (ع) — از ولادت تا شهادت",
+  "version": "4.0.0",
+  "description": "سایت چندصفحه‌ای سیرهٔ امام علی النقی الهادی (ع) — دهمین امام شیعیان",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,7 +12,8 @@
   },
   "dependencies": {
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",

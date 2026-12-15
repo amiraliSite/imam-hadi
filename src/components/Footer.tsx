@@ -1,30 +1,36 @@
+import { Link } from 'react-router-dom'
+import { salawat } from '../data'
+
+const pages = [
+  { to: '/', t: 'خانه' },
+  { to: '/life', t: 'زندگی‌نامه' },
+  { to: '/timeline', t: 'خط زمان' },
+  { to: '/samarra', t: 'سامرا و خلفا' },
+  { to: '/sayings', t: 'سخنان' },
+  { to: '/ziyarat', t: 'زیارت و دعا' },
+  { to: '/legacy', t: 'میراث و وکلا' },
+  { to: '/martyrdom', t: 'شهادت و حرم' },
+  { to: '/gallery', t: 'گالری' },
+]
+
 export default function Footer() {
   return (
     <footer>
-      <div className="container">
-        <p className="foot-salawat">اَللّهُمَّ صَلِّ عَلی مُحَمَّدٍ وَ آلِ مُحَمَّد</p>
-        <div className="foot-src">
-          <a href="https://fa.wikishia.net/view/امام_هادی_علیه‌السلام" target="_blank" rel="noopener">
-            ویکی‌شیعه
-          </a>
-          <a href="https://hawzah.net" target="_blank" rel="noopener">
-            حوزه‌نت
-          </a>
-          <a href="https://ahlolbait.com/content/29107" target="_blank" rel="noopener">
-            چهل حدیث امام هادی (ع) — معارف اهل‌البیت
-          </a>
-          <a href="https://lib.eshia.ir" target="_blank" rel="noopener">
-            تحف العقول — کتابخانهٔ اهل‌البیت
-          </a>
-        </div>
-        <p className="foot-credit">
-          ساخته‌شده با <span style={{ color: 'var(--gold)' }}>✦</span> برای یادبود امام علی بن محمد
-          الهادی (علیه‌السلام) — انتشار:{' '}
-          <a href="https://github.com/amiralisite" target="_blank" rel="noopener">
-            amiralisite
-          </a>
-        </p>
-      </div>
+      <p className="ar gold-text" style={{ fontSize: '1.1rem' }}>{salawat}</p>
+      <nav className="footer-map" aria-label="نقشهٔ سایت">
+        {pages.map((p) => (
+          <Link key={p.to} to={p.to}>
+            {p.t}
+          </Link>
+        ))}
+      </nav>
+      <p style={{ marginTop: 14 }}>
+        ✦ سایت زندگی‌نامهٔ <span className="gold-text">امام علی النقی الهادی (علیه‌السلام)</span> ✦
+      </p>
+      <p className="fnote">
+        ساخته‌شده با React + TypeScript — منابع: تحف العقول، بحارالانوار، کشف الغمة، الدرّة الباهرة،
+        کامل الزیارات ابن قولویه، الاحتجاج طبرسی و دانشنامه‌های تخصصی اهل‌بیت (ع)
+      </p>
     </footer>
   )
 }
